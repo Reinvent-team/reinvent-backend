@@ -19,6 +19,11 @@ app.get("/api/projects", async (c) => {
 	return c.json({ success: true, data: [] });
 });
 
+// Root Healthcheck (Railway often hits / to check if the app is alive)
+app.get("/", (c) => {
+	return c.text("OK");
+});
+
 app.get("/api/health", (c) => {
 	return c.json({ status: "ok", message: "Backend is running" });
 });
