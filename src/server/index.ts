@@ -1,7 +1,5 @@
 import { Hono } from "hono";
 import { cors } from "hono/cors";
-import { db } from "./db";
-import { projects, contacts } from "./db/schema";
 import { zValidator } from "@hono/zod-validator";
 import { contactSchema } from "../shared/schemas";
 import { Resend } from "resend";
@@ -16,17 +14,9 @@ app.use('*', cors({
   allowMethods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS'],
 }));
 
-// Projects API
+// Projects API (Mocked without DB)
 app.get("/api/projects", async (c) => {
-	try {
-		const allProjects = await db.select().from(projects);
-		return c.json({ success: true, data: allProjects });
-	} catch (_error) {
-		return c.json(
-			{ success: false, message: "Database connection failed", data: [] },
-			500,
-		);
-	}
+	return c.json({ success: true, data: [] });
 });
 
 app.get("/api/health", (c) => {
