@@ -60,6 +60,7 @@ app.post("/api/contact", zValidator("json", contactSchema), async (c) => {
 });
 
 export default {
-	port: process.env.PORT || 3000,
+	port: process.env.PORT ? parseInt(process.env.PORT) : 3000,
+	hostname: "0.0.0.0",
 	fetch: app.fetch,
 };
