@@ -55,8 +55,7 @@ app.post("/api/contact", zValidator("json", contactSchema), async (c) => {
 		body { background-color: #f9fafb; margin: 0; padding: 0; }
 		.email-wrapper { background-color: #f9fafb; padding: 60px 20px; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; min-height: 100vh; }
 		.email-card { max-width: 560px; margin: 0 auto; background-color: #ffffff; border: 1px solid #e5e7eb; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1); }
-		.email-header { background-color: #f3f4f6; padding: 40px 40px 30px; text-align: center; border-bottom: 1px solid #e5e7eb; }
-		.header-title { color: #111827; margin: 0; font-size: 20px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+		.email-header { background-color: #f3f4f6; padding: 40px 40px; text-align: center; border-bottom: 1px solid #e5e7eb; }
 		.text-body { color: #4b5563; font-size: 16px; margin-top: 0; margin-bottom: 32px; line-height: 1.6; font-weight: 400; }
 		.text-highlight { color: #111827; font-weight: 600; }
 		.data-box { background-color: #f9fafb; border-radius: 12px; padding: 30px; margin-bottom: 32px; border: 1px solid #e5e7eb; }
@@ -64,7 +63,7 @@ app.post("/api/contact", zValidator("json", contactSchema), async (c) => {
 		.data-value { color: #111827; font-size: 17px; font-weight: 500; }
 		.data-link { color: #2563eb; text-decoration: none; font-size: 17px; font-weight: 500; }
 		.message-title { color: #111827; font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; margin-top: 0; margin-bottom: 16px; font-weight: 600; }
-		.message-box { background-color: #f8fafc; border-left: 3px solid #3b82f6; padding: 24px; color: #334155; font-size: 15px; line-height: 1.8; border-radius: 0 12px 12px 0; border: 1px solid #e2e8f0; border-left: 3px solid #3b82f6; }
+		.message-box { background-color: #f8fafc; padding: 24px; color: #334155; font-size: 15px; line-height: 1.8; border-radius: 0 12px 12px 0; border: 1px solid #e2e8f0; border-left: 4px solid #1f7a8c; }
 		.email-footer { background-color: #f3f4f6; padding: 30px 40px; text-align: center; border-top: 1px solid #e5e7eb; }
 		.footer-text { color: #6b7280; font-size: 12px; margin: 0; line-height: 1.8; letter-spacing: 0.5px; }
 		.footer-link { color: #4b5563; text-decoration: underline; }
@@ -74,7 +73,6 @@ app.post("/api/contact", zValidator("json", contactSchema), async (c) => {
 			body, .email-wrapper { background-color: #050505 !important; }
 			.email-card { background-color: #0a0a0a !important; border-color: #1f2937 !important; }
 			.email-header { background-color: #030303 !important; border-color: #1f2937 !important; }
-			.header-title { color: #ffffff !important; }
 			.text-body { color: #a1a1aa !important; }
 			.text-highlight { color: #ffffff !important; }
 			.data-box { background-color: #111111 !important; border-color: #27272a !important; }
@@ -82,7 +80,7 @@ app.post("/api/contact", zValidator("json", contactSchema), async (c) => {
 			.data-value { color: #ffffff !important; }
 			.data-link { color: #60a5fa !important; }
 			.message-title { color: #ffffff !important; }
-			.message-box { background-color: #050505 !important; border-color: #1f2937 !important; border-left-color: #3b82f6 !important; color: #d4d4d8 !important; }
+			.message-box { background-color: #050505 !important; border-color: #1f2937 !important; border-left-color: #1f7a8c !important; color: #d4d4d8 !important; }
 			.email-footer { background-color: #030303 !important; border-color: #1f2937 !important; }
 			.footer-text { color: #52525b !important; }
 			.footer-link { color: #71717a !important; }
@@ -98,8 +96,7 @@ app.post("/api/contact", zValidator("json", contactSchema), async (c) => {
 			
 			<!-- Header -->
 			<div class="email-header">
-				<img src="https://reinvent-landing.vercel.app/assets/images/ISOTIPO_PNG%20(3).png" alt="Re-invent" style="height: 48px; width: auto; margin-bottom: 24px; display: inline-block;" />
-				<h2 class="header-title">Nuevo Prospecto</h2>
+				<img src="https://reinvent-landing.vercel.app/assets/images/ISOTIPO_PNG%20(3).png" alt="Re-invent" style="height: 72px; width: auto; display: inline-block;" />
 			</div>
 
 			<!-- Body -->
